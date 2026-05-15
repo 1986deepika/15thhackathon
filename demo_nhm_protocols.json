@@ -1,0 +1,89 @@
+[
+  {
+    "id": "demo-anc-danger-signs",
+    "document_name": "demo_nhm_protocols.json",
+    "programme_name": "NHM Reproductive and Child Health Programme",
+    "source_type": "local_demo_seed",
+    "keywords": [
+      "anc",
+      "antenatal",
+      "pregnancy",
+      "pregnant",
+      "maternal",
+      "கர்ப்பம்",
+      "கர்ப்பிணி",
+      "தாய்மை",
+      "ಗರ್ಭಿಣಿ",
+      "ಗರ್ಭಧಾರಣೆ",
+      "ತಾಯಂದಿರು"
+    ],
+    "text": "For antenatal danger signs, an ASHA or ANM should ask about severe headache, blurred vision, swelling of face or hands, vaginal bleeding, convulsions, severe abdominal pain, fever, breathlessness, and reduced fetal movement. If any danger sign is present, inform the PHC Medical Officer and arrange referral according to local NHM referral linkage. Do not give a diagnosis in the field; document symptoms, vitals if available, and referral action.",
+    "text_tamil": "கர்ப்பகால அபாய அறிகுறிகளுக்கு, ASHA அல்லது ANM கடுமையான தலைவலி, பார்வை மங்குதல், முகம் அல்லது கைகளில் வீக்கம், யோனி இரத்தப்போக்கு, வலிப்பு, கடுமையான வயிற்று வலி, காய்ச்சல், மூச்சுத்திணறல், கருவின் அசைவு குறைதல் ஆகியவற்றைப் பற்றி கேட்க வேண்டும். எந்த அபாய அறிகுறியும் இருந்தால், PHC மருத்துவ அலுவலருக்கு தெரிவித்து, உள்ளூர் NHM பரிந்துரை இணைப்பின்படி பரிந்துரையை ஏற்பாடு செய்ய வேண்டும். களத்தில் நோயறிதல் சொல்ல வேண்டாம்; அறிகுறிகள், கிடைத்தால் உயிர் அளவுகள், மற்றும் பரிந்துரை நடவடிக்கையை பதிவு செய்ய வேண்டும்.",
+    "text_kannada": "ಗರ್ಭಧಾರಣೆಯ ಅಪಾಯ ಲಕ್ಷಣಗಳಿಗೆ, ASHA ಅಥವಾ ANM ತೀವ್ರ ತಲೆನೋವು, ದೃಷ್ಟಿ ಮಂಕಾಗುವುದು, ಮುಖ ಅಥವಾ ಕೈಗಳಲ್ಲಿ ಊತ, ಯೋನಿ ರಕ್ತಸ್ರಾವ, ಫಿಟ್ಸ್, ತೀವ್ರ ಹೊಟ್ಟೆ ನೋವು, ಜ್ವರ, ಉಸಿರಾಟದ ತೊಂದರೆ, ಮತ್ತು ಭ್ರೂಣ ಚಲನೆ ಕಡಿಮೆಯಾಗಿರುವುದನ್ನು ಕೇಳಬೇಕು. ಯಾವುದೇ ಅಪಾಯ ಲಕ್ಷಣ ಇದ್ದರೆ, PHC ವೈದ್ಯಾಧಿಕಾರಿಗೆ ತಿಳಿಸಿ ಸ್ಥಳೀಯ NHM ರೆಫರಲ್ ಸಂಪರ್ಕದಂತೆ ರೆಫರಲ್ ವ್ಯವಸ್ಥೆ ಮಾಡಬೇಕು. ಕ್ಷೇತ್ರದಲ್ಲಿ ರೋಗನಿರ್ಣಯ ಹೇಳಬಾರದು; ಲಕ್ಷಣಗಳು, ಲಭ್ಯವಿದ್ದರೆ ಜೀವಚಿಹ್ನೆಗಳು, ಮತ್ತು ರೆಫರಲ್ ಕ್ರಮವನ್ನು ದಾಖಲಿಸಬೇಕು."
+  },
+  {
+    "id": "demo-fever-field-triage",
+    "document_name": "demo_nhm_protocols.json",
+    "programme_name": "National Health Mission",
+    "source_type": "local_demo_seed",
+    "keywords": [
+      "fever",
+      "temperature",
+      "surveillance",
+      "outbreak",
+      "காய்ச்சல்",
+      "வெப்பநிலை",
+      "கண்காணிப்பு",
+      "ಜ್ವರ",
+      "ತಾಪಮಾನ",
+      "ನಿಗಾವಳಿ"
+    ],
+    "text": "For fever reported during a field visit, record duration of fever, temperature if available, associated symptoms, travel or outbreak exposure, pregnancy status, age, and danger signs such as altered sensorium, breathing difficulty, persistent vomiting, severe weakness, convulsions, or bleeding. Refer urgently if danger signs are present. If no danger signs are present, advise PHC evaluation and follow local NHM fever surveillance and reporting instructions.",
+    "text_tamil": "களப்பணியின் போது காய்ச்சல் தெரிவிக்கப்பட்டால், காய்ச்சலின் காலம், கிடைத்தால் வெப்பநிலை, தொடர்புடைய அறிகுறிகள், பயணம் அல்லது நோய் பரவல் தொடர்பு, கர்ப்ப நிலை, வயது, மற்றும் உணர்வு மாற்றம், மூச்சுத்திணறல், தொடர்ந்து வாந்தி, கடுமையான பலவீனம், வலிப்பு, இரத்தப்போக்கு போன்ற அபாய அறிகுறிகளை பதிவு செய்ய வேண்டும். அபாய அறிகுறிகள் இருந்தால் அவசரமாக பரிந்துரைக்க வேண்டும். அபாய அறிகுறிகள் இல்லையெனில், PHC மதிப்பீட்டை அறிவுறுத்தி, உள்ளூர் NHM காய்ச்சல் கண்காணிப்பு மற்றும் அறிக்கை வழிமுறைகளைப் பின்பற்ற வேண்டும்.",
+    "text_kannada": "ಕ್ಷೇತ್ರ ಭೇಟಿಯ ವೇಳೆ ಜ್ವರ ತಿಳಿಸಿದರೆ, ಜ್ವರದ ಅವಧಿ, ಲಭ್ಯವಿದ್ದರೆ ತಾಪಮಾನ, ಸಂಬಂಧಿತ ಲಕ್ಷಣಗಳು, ಪ್ರಯಾಣ ಅಥವಾ ರೋಗಪ್ರಸರ ಸಂಪರ್ಕ, ಗರ್ಭಧಾರಣೆಯ ಸ್ಥಿತಿ, ವಯಸ್ಸು, ಮತ್ತು ಅರಿವು ಬದಲಾವಣೆ, ಉಸಿರಾಟದ ತೊಂದರೆ, ನಿರಂತರ ವಾಂತಿ, ತೀವ್ರ ದೌರ್ಬಲ್ಯ, ಫಿಟ್ಸ್, ಅಥವಾ ರಕ್ತಸ್ರಾವದಂತಹ ಅಪಾಯ ಲಕ್ಷಣಗಳನ್ನು ದಾಖಲಿಸಬೇಕು. ಅಪಾಯ ಲಕ್ಷಣಗಳಿದ್ದರೆ ತುರ್ತುವಾಗಿ ರೆಫರ್ ಮಾಡಬೇಕು. ಅಪಾಯ ಲಕ್ಷಣಗಳಿಲ್ಲದಿದ್ದರೆ, PHC ಮೌಲ್ಯಮಾಪನಕ್ಕೆ ಸಲಹೆ ನೀಡಿ ಸ್ಥಳೀಯ NHM ಜ್ವರ ನಿಗಾವಳಿ ಮತ್ತು ವರದಿ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಬೇಕು."
+  },
+  {
+    "id": "demo-diarrhoea-referral",
+    "document_name": "demo_nhm_protocols.json",
+    "programme_name": "NHM Child Health Programme",
+    "source_type": "local_demo_seed",
+    "keywords": [
+      "diarrhoea",
+      "diarrhea",
+      "child",
+      "dehydration",
+      "stool",
+      "வயிற்றுப்போக்கு",
+      "குழந்தை",
+      "நீரிழப்பு",
+      "ಮಲಬದ್ಧತೆ",
+      "ಅತಿಸಾರ",
+      "ಮಗು",
+      "ನೀರಳಿಕೆ"
+    ],
+    "text": "For diarrhoea in a child, assess for dehydration signs including lethargy, inability to drink, sunken eyes, very thirsty behavior, reduced urine, blood in stool, repeated vomiting, and fever. Refer immediately if severe dehydration signs, blood in stool, persistent vomiting, very young age, or danger signs are present. Document stool frequency, vomiting, fluid intake, urine output, temperature, and referral decision.",
+    "text_tamil": "குழந்தைக்கு வயிற்றுப்போக்கு இருந்தால், சோர்வு, குடிக்க முடியாமை, கண்கள் உள்ளிழைதல், அதிக தாகம், சிறுநீர் குறைதல், மலத்தில் இரத்தம், மீண்டும் மீண்டும் வாந்தி, காய்ச்சல் போன்ற நீரிழப்பு அறிகுறிகளை மதிப்பிட வேண்டும். கடுமையான நீரிழப்பு அறிகுறிகள், மலத்தில் இரத்தம், தொடர்ந்து வாந்தி, மிகவும் குறைந்த வயது, அல்லது அபாய அறிகுறிகள் இருந்தால் உடனடியாக பரிந்துரைக்க வேண்டும். மலம் கழிக்கும் எண்ணிக்கை, வாந்தி, திரவ உட்கொள்ளல், சிறுநீர் வெளியேற்றம், வெப்பநிலை, மற்றும் பரிந்துரை முடிவை பதிவு செய்ய வேண்டும்.",
+    "text_kannada": "ಮಗುವಿಗೆ ಅತಿಸಾರ ಇದ್ದರೆ, ಸುಸ್ತು, ಕುಡಿಯಲು ಆಗದಿರುವುದು, ಕಣ್ಣು ಒಳಕಾಣುವುದು, ತುಂಬಾ ದಾಹ, ಮೂತ್ರ ಕಡಿಮೆಯಾಗುವುದು, ಮಲದಲ್ಲಿ ರಕ್ತ, ಮರುಮರು ವಾಂತಿ, ಮತ್ತು ಜ್ವರದಂತಹ ನೀರಳಿಕೆ ಲಕ್ಷಣಗಳನ್ನು ಪರಿಶೀಲಿಸಬೇಕು. ತೀವ್ರ ನೀರಳಿಕೆ ಲಕ್ಷಣಗಳು, ಮಲದಲ್ಲಿ ರಕ್ತ, ನಿರಂತರ ವಾಂತಿ, ತುಂಬಾ ಚಿಕ್ಕ ವಯಸ್ಸು, ಅಥವಾ ಅಪಾಯ ಲಕ್ಷಣಗಳಿದ್ದರೆ ತಕ್ಷಣ ರೆಫರ್ ಮಾಡಬೇಕು. ಮಲದ ಆವೃತ್ತಿ, ವಾಂತಿ, ದ್ರವ ಸೇವನೆ, ಮೂತ್ರದ ಪ್ರಮಾಣ, ತಾಪಮಾನ, ಮತ್ತು ರೆಫರಲ್ ನಿರ್ಧಾರವನ್ನು ದಾಖಲಿಸಬೇಕು."
+  },
+  {
+    "id": "demo-tb-symptom-screening",
+    "document_name": "demo_nhm_protocols.json",
+    "programme_name": "National Tuberculosis Elimination Programme under NHM",
+    "source_type": "local_demo_seed",
+    "keywords": [
+      "tb",
+      "tuberculosis",
+      "cough",
+      "ntep",
+      "காசநோய்",
+      "இருமல்",
+      "டிபி",
+      "ಕ್ಷಯರೋಗ",
+      "ಕೆಮ್ಮು",
+      "ಟಿಬಿ"
+    ],
+    "text": "For TB symptom screening, ask about cough lasting two weeks or more, fever, night sweats, weight loss, contact with a known TB patient, and previous TB treatment. If symptoms are present, refer the person to the PHC or designated testing facility as per local NTEP workflow. Do not label the person as having TB without confirmatory testing.",
+    "text_tamil": "காசநோய் அறிகுறி திரையிடலுக்கு, இரண்டு வாரங்கள் அல்லது அதற்கு மேல் நீடிக்கும் இருமல், காய்ச்சல், இரவு வியர்வை, உடல் எடை குறைதல், அறியப்பட்ட காசநோயாளியுடன் தொடர்பு, முந்தைய காசநோய் சிகிச்சை ஆகியவற்றைப் பற்றி கேட்க வேண்டும். அறிகுறிகள் இருந்தால், உள்ளூர் NTEP செயல்முறையின்படி அந்த நபரை PHC அல்லது நியமிக்கப்பட்ட பரிசோதனை மையத்திற்கு பரிந்துரைக்க வேண்டும். உறுதிப்படுத்தும் பரிசோதனை இல்லாமல் அந்த நபருக்கு காசநோய் உள்ளது என்று சொல்ல வேண்டாம்.",
+    "text_kannada": "ಟಿಬಿ ಲಕ್ಷಣ ಪರಿಶೀಲನೆಗೆ, ಎರಡು ವಾರಗಳು ಅಥವಾ ಹೆಚ್ಚು ಇರುವ ಕೆಮ್ಮು, ಜ್ವರ, ರಾತ್ರಿ ಬೆವರು, ತೂಕ ಕಡಿಮೆಯಾಗುವುದು, ತಿಳಿದಿರುವ ಟಿಬಿ ರೋಗಿಯ ಸಂಪರ್ಕ, ಮತ್ತು ಹಿಂದಿನ ಟಿಬಿ ಚಿಕಿತ್ಸೆ ಬಗ್ಗೆ ಕೇಳಬೇಕು. ಲಕ್ಷಣಗಳಿದ್ದರೆ, ಸ್ಥಳೀಯ NTEP ಕ್ರಮದಂತೆ ವ್ಯಕ್ತಿಯನ್ನು PHC ಅಥವಾ ನಿಗದಿತ ಪರೀಕ್ಷಾ ಕೇಂದ್ರಕ್ಕೆ ರೆಫರ್ ಮಾಡಬೇಕು. ದೃಢೀಕರಣ ಪರೀಕ್ಷೆಯಿಲ್ಲದೆ ವ್ಯಕ್ತಿಗೆ ಟಿಬಿ ಇದೆ ಎಂದು ಹೇಳಬಾರದು."
+  }
+]

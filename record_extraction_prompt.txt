@@ -1,0 +1,33 @@
+Extract a patient visit record from the transcript.
+
+Rules:
+- Return JSON only.
+- Never guess clinical fields.
+- If diagnosis is unclear, leave it blank and set needs_review to true.
+- Ask one follow-up question for the most important missing critical field.
+
+Required JSON shape:
+{
+  "patient_record": {
+    "patient_name": "",
+    "age": "",
+    "gender": "",
+    "village": "",
+    "visit_date": "",
+    "chief_complaint": "",
+    "vitals": {
+      "temperature": "",
+      "bp": "",
+      "weight": "",
+      "spo2": ""
+    },
+    "diagnosis": "",
+    "treatment_given": "",
+    "medicines_prescribed": [],
+    "follow_up_date": "",
+    "referred": false,
+    "referred_to": ""
+  },
+  "follow_up_question": null,
+  "needs_review": false
+}
